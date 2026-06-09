@@ -1,0 +1,51 @@
+/**
+ * Name: Thomas John Martin
+ * Date: 6/8/2026
+ * Desc: A single page website that takes in a form to create a Multiplication Table
+ */
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Dynamic Multiplication Table</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+  </head>
+  <body class="container">
+
+    <h1 class="text-center">Dynamic Multiplication Table</h1>
+
+    <form id="multiplicationForm" class="bg-light p-4 rounded shadow-sm border">
+      <div class="row">
+        <div class="col-md-6">
+          <label for="minColValue" class="form-label">Minimum Column Value (-50 to 50)</label>
+          <input type="number" class="form-control" id="minColValue" min="-50" max="50" required value="1">
+        </div>
+        <div class="col-md-6">
+          <label for="maxColValue" class="form-label">Maximum Column Value (-50 to 50)</label>
+          <input type="number" class="form-control" id="maxColValue" min="-50" max="50" required value="10">
+        </div>
+      </div>
+
+      <div class="row mb-3 mt-3">
+        <div class="col-md-6">
+          <label for="minRowValue" class="form-label">Minimum Row Value (-50 to 50)</label>
+          <input type="number" class="form-control" id="minRowValue" min="-50" max="50" required value="1">
+        </div>
+        <div class="col-md-6">
+          <label for="maxRowValue" class="form-label">Maximum Row Value (-50 to 50)</label>
+          <input type="number" class="form-control" id="maxRowValue" min="-50" max="50" required value="10">
+        </div>
+      </div>
+
+      <button type="submit" class="btn btn-primary w-100">Generate Table</button>
+    </form>
+
+    <div id="error-message" class="alert alert-danger d-none" role="alert"></div>
+
+    <div id="table-container" class="table-responsive mt-4 border rounded" style="max-height: 500px;"></div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
